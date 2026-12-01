@@ -1,4 +1,4 @@
-package LEARNING.HACKERRANK.JAVA;
+package Learning.HackerRank.Java;
 
 public class WelcometoJava {
     public static void main(String[] args) {
